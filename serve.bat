@@ -1,0 +1,3 @@
+@echo off
+echo Starting PantaiGo Laravel Server with PHP 8.2...
+C:\php\php.exe artisan serve --host=0.0.0.0 --port=8000

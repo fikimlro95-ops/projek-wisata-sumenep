@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Basis Data & ERD - PantaiGo</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+        
+        :root {
+            --primary: #0284c7;
+            --primary-dark: #0369a1;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --bg-light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px;
+            background: #f1f5f9;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 48px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+
+        .header {
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            color: var(--primary-dark);
+            font-size: 28px;
+            margin: 0 0 8px 0;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin: 0;
+        }
+
+        .badge-grid {
+            display: flex;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        h2 {
+            color: #0f172a;
+            font-size: 20px;
+            margin-top: 36px;
+            margin-bottom: 16px;
+            border-left: 4px solid var(--primary);
+            padding-left: 12px;
+        }
+
+        h3 {
+            font-size: 16px;
+            color: var(--primary-dark);
+            margin-top: 24px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        p {
+            color: #334155;
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+
+        .table-desc {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            font-style: italic;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            margin-bottom: 24px;
+            background: #ffffff;
+        }
+
+        th {
+            background: #f8fafc;
+            color: #334155;
+            font-weight: 600;
+            text-align: left;
+            padding: 10px 14px;
+            border: 1px solid var(--border);
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        td {
+            padding: 9px 14px;
+            border: 1px solid var(--border);
+            color: #334155;
+        }
+
+        tr:nth-child(even) td {
+            background: #fafafa;
+        }
+
+        .field-name {
+            font-family: 'Fira Code', monospace;
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+        .type-badge {
+            font-family: 'Fira Code', monospace;
+            color: #0369a1;
+            background: #f0f9ff;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 11px;
+        }
+
+        .pk {
+            background: #fef3c7;
+            color: #b45309;
+            font-weight: 600;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 11px;
+        }
+
+        .fk {
+            background: #e0e7ff;
+            color: #4338ca;
+            font-weight: 600;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 11px;
+        }
+
+        .erd-box {
+            background: #0f172a;
+            color: #f8fafc;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Fira Code', monospace;
+            font-size: 12px;
+            line-height: 1.5;
+            overflow-x: auto;
+            margin-bottom: 24px;
+        }
+
+        .print-btn {
+            background: var(--primary);
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .print-btn:hover {
+            background: var(--primary-dark);
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 20px;
+                max-width: 100%;
+            }
+            .print-btn {
+                display: none;
+            }
+            h2 {
+                page-break-before: auto;
+            }
+            table {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button class="print-btn" onclick="window.print()">🖨️ Cetak / Simpan ke PDF (Ctrl + P)</button>
+        
+        <div class="header">
+            <h1>DOKUMENTASI STRUKTUR BASIS DATA & ERD</h1>
+            <p class="subtitle">Platform Sistem Informasi & E-Ticketing Wisata Pesisir <strong>PantaiGo (Sumenep)</strong></p>
+            <div class="badge-grid">
+                <span class="badge">RDBMS: MariaDB / MySQL</span>
+                <span class="badge">Arsitektur: 3NF Relasional</span>
+                <span class="badge">Primary Key: UUID (36-char)</span>
+                <span class="badge">Total Entitas: 14 Tabel</span>
+            </div>
+        </div>
+
+        <h2>1. Entity Relationship Diagram (ERD)</h2>
+        <p>Hubungan keterkaitan antar tabel dalam sistem PantaiGo digambarkan melalui notasi Crow's Foot ERD berikut:</p>
+        
+        <div class="erd-box">
+[USERS] (1) -----------------------&lt; (M) [BOOKINGS] (1) ------|| (1) [PAYMENTS]
+   |                                          |
+   |--&lt; (M) [REVIEWS]                         |------|| (1) [TICKETS]
+   |--&lt; (M) [FAVORITES]                       |------&lt; (M) [BOOKING_PARTICIPANTS]
+   |--&lt; (M) [NOTIFICATIONS]                  |------&lt; (M) [REFUNDS]
+   |--&lt; (M) [REFUNDS]                         |
+                                              |
+[PARTNERS] (1) -----&lt; (M) [ACTIVITIES] (1) ---|
+   |                         |
+   |--&lt; (M) [WITHDRAWALS]    |--&lt; (M) [SCHEDULES]
+   |
+[DESTINATIONS] (1) ----------|
+        </div>
+
+        <h2>2. Kamus Data & Spesifikasi Tabel (Data Dictionary)</h2>
+
+        <h3>1. Tabel: <code>users</code></h3>
+        <p class="table-desc">Menyimpan data identitas akun pengguna (Wisatawan, Mitra Operator, dan Super Admin).</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Kolom</th>
+                    <th>Tipe Data</th>
+                    <th>Constraint</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="field-name">id</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="pk">PK</span></td><td>UUID unik pengguna</td></tr>
+                <tr><td class="field-name">name</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Nama lengkap</td></tr>
+                <tr><td class="field-name">email</td><td><span class="type-badge">VARCHAR(255)</span></td><td>UNIQUE</td><td>Email akun</td></tr>
+                <tr><td class="field-name">phone</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NULLABLE</td><td>Nomor telepon/WhatsApp</td></tr>
+                <tr><td class="field-name">password</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Hash kata sandi Bcrypt</td></tr>
+                <tr><td class="field-name">role</td><td><span class="type-badge">VARCHAR(50)</span></td><td>DEFAULT 'CUSTOMER'</td><td>Role: CUSTOMER, PARTNER, ADMIN</td></tr>
+                <tr><td class="field-name">avatarColor</td><td><span class="type-badge">VARCHAR(20)</span></td><td>DEFAULT '#087E8B'</td><td>Warna inisial profil</td></tr>
+                <tr><td class="field-name">avatar</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NULLABLE</td><td>Path foto profil</td></tr>
+                <tr><td class="field-name">created_at, updated_at</td><td><span class="type-badge">TIMESTAMP</span></td><td>NULLABLE</td><td>Jejak waktu sistem</td></tr>
+            </tbody>
+        </table>
+
+        <h3>2. Tabel: <code>partners</code></h3>
+        <p class="table-desc">Menyimpan data legalitas dan profil bisnis mitra pengelola wahana/loket wisata.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Kolom</th>
+                    <th>Tipe Data</th>
+                    <th>Constraint</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="field-name">id</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="pk">PK</span></td><td>UUID unik mitra</td></tr>
+                <tr><td class="field-name">slug</td><td><span class="type-badge">VARCHAR(255)</span></td><td>UNIQUE</td><td>Slug URL mitra</td></tr>
+                <tr><td class="field-name">name</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Nama badan usaha/kelompok</td></tr>
+                <tr><td class="field-name">ownerName</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Nama pemilik/penanggung jawab</td></tr>
+                <tr><td class="field-name">email</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Email kontak usaha</td></tr>
+                <tr><td class="field-name">phone</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Nomor telepon</td></tr>
+                <tr><td class="field-name">location</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Alamat operasional</td></tr>
+                <tr><td class="field-name">description</td><td><span class="type-badge">TEXT</span></td><td>NOT NULL</td><td>Profil usaha</td></tr>
+                <tr><td class="field-name">status</td><td><span class="type-badge">VARCHAR(50)</span></td><td>DEFAULT 'PENDING'</td><td>Status: PENDING, VERIFIED, REJECTED</td></tr>
+                <tr><td class="field-name">rating</td><td><span class="type-badge">DOUBLE</span></td><td>DEFAULT 0</td><td>Rating performa mitra</td></tr>
+                <tr><td class="field-name">documentUrl</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NULLABLE</td><td>File surat izin legalitas usaha</td></tr>
+                <tr><td class="field-name">avatarUrl</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NULLABLE</td><td>Logo resmi mitra</td></tr>
+                <tr><td class="field-name">bankName</td><td><span class="type-badge">VARCHAR(100)</span></td><td>NULLABLE</td><td>Nama bank pencairan saldo (BCA, BRI, Mandiri, dll)</td></tr>
+                <tr><td class="field-name">bankAccountNumber</td><td><span class="type-badge">VARCHAR(100)</span></td><td>NULLABLE</td><td>Nomor rekening bank mitra</td></tr>
+                <tr><td class="field-name">bankAccountName</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NULLABLE</td><td>Atas nama pemilik rekening tabungan</td></tr>
+            </tbody>
+        </table>
+
+        <h3>3. Tabel: <code>destinations</code></h3>
+        <p class="table-desc">Master data destinasi wisata di Kabupaten Sumenep beserta titik koordinat peta GPS akurat.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Kolom</th>
+                    <th>Tipe Data</th>
+                    <th>Constraint</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="field-name">id</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="pk">PK</span></td><td>UUID destinasi</td></tr>
+                <tr><td class="field-name">slug</td><td><span class="type-badge">VARCHAR(255)</span></td><td>UNIQUE</td><td>Slug nama destinasi</td></tr>
+                <tr><td class="field-name">name</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Nama objek wisata</td></tr>
+                <tr><td class="field-name">city, province, island</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Lokasi geografis wilayah</td></tr>
+                <tr><td class="field-name">description</td><td><span class="type-badge">TEXT</span></td><td>NOT NULL</td><td>Deskripsi lengkap daya tarik</td></tr>
+                <tr><td class="field-name">image</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Foto utama destinasi</td></tr>
+                <tr><td class="field-name">rating, reviewCount</td><td><span class="type-badge">DOUBLE, INT</span></td><td>DEFAULT 4.5, 0</td><td>Statistik ulasan</td></tr>
+                <tr><td class="field-name">lat, lng</td><td><span class="type-badge">DOUBLE</span></td><td>NOT NULL</td><td>Koordinat Latitude & Longitude</td></tr>
+                <tr><td class="field-name">maps_url, navigasi_url</td><td><span class="type-badge">TEXT</span></td><td>NULLABLE</td><td>Tautan rute Google Maps rute langsung</td></tr>
+            </tbody>
+        </table>
+
+        <h3>4. Tabel: <code>activities</code></h3>
+        <p class="table-desc">Wahana, tiket masuk, kapal sewa, dan paket wisata pesisir yang ditawarkan oleh mitra.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Kolom</th>
+                    <th>Tipe Data</th>
+                    <th>Constraint</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="field-name">id</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="pk">PK</span></td><td>UUID wahana</td></tr>
+                <tr><td class="field-name">slug, name</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Slug unik & Nama wahana</td></tr>
+                <tr><td class="field-name">category</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Kategori wahana (Watersport, Diving, dll)</td></tr>
+                <tr><td class="field-name">price</td><td><span class="type-badge">INT</span></td><td>NOT NULL</td><td>Tarif tiket per orang (Rp)</td></tr>
+                <tr><td class="field-name">durationMin</td><td><span class="type-badge">INT</span></td><td>NOT NULL</td><td>Durasi aktivitas (menit)</td></tr>
+                <tr><td class="field-name">capacityPerSlot</td><td><span class="type-badge">INT</span></td><td>NOT NULL</td><td>Kapasitas maksimal per jam/sesi</td></tr>
+                <tr><td class="field-name">images, includes, safety</td><td><span class="type-badge">JSON</span></td><td>NOT NULL</td><td>Galeri foto, fasilitas & SOP keselamatan</td></tr>
+                <tr><td class="field-name">partnerId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> -> partners.id</td><td>Mitra penyedia (CASCADE)</td></tr>
+                <tr><td class="field-name">destinationId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> -> destinations.id</td><td>Lokasi objek wisata (CASCADE)</td></tr>
+            </tbody>
+        </table>
+
+        <h3>5. Tabel: <code>schedules</code></h3>
+        <p class="table-desc">Manajemen jadwal operasional dan kuota peserta harian per sesi jam.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Kolom</th>
+                    <th>Tipe Data</th>
+                    <th>Constraint</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="field-name">id</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="pk">PK</span></td><td>UUID jadwal</td></tr>
+                <tr><td class="field-name">activityId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> -> activities.id</td><td>Wahana terkait</td></tr>
+                <tr><td class="field-name">date, time</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Tanggal (YYYY-MM-DD) & Jam (HH:mm)</td></tr>
+                <tr><td class="field-name">capacity, booked</td><td><span class="type-badge">INT</span></td><td>NOT NULL, DEFAULT 0</td><td>Kuota total & Jumlah terisi</td></tr>
+                <tr><td class="field-name">status</td><td><span class="type-badge">VARCHAR(255)</span></td><td>DEFAULT 'AVAILABLE'</td><td>Status ketersediaan kuota</td></tr>
+            </tbody>
+        </table>
+
+        <h3>6. Tabel: <code>bookings</code></h3>
+        <p class="table-desc">Data transaksi reservasi tiket wisata oleh wisatawan.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Kolom</th>
+                    <th>Tipe Data</th>
+                    <th>Constraint</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="field-name">id</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="pk">PK</span></td><td>UUID transaksi</td></tr>
+                <tr><td class="field-name">code</td><td><span class="type-badge">VARCHAR(255)</span></td><td>UNIQUE</td><td>Kode booking publik (cth: PG-123456)</td></tr>
+                <tr><td class="field-name">userId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> -> users.id</td><td>ID pembeli tiket</td></tr>
+                <tr><td class="field-name">activityId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> -> activities.id</td><td>ID wahana yang dipesan</td></tr>
+                <tr><td class="field-name">date, time</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Jadwal kedatangan yang dipilih</td></tr>
+                <tr><td class="field-name">participants</td><td><span class="type-badge">INT</span></td><td>NOT NULL</td><td>Jumlah peserta rombongan</td></tr>
+                <tr><td class="field-name">contactName, Phone, Email</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>Kontak wisatawan pemesan</td></tr>
+                <tr><td class="field-name">amount, adminFee, total</td><td><span class="type-badge">INT</span></td><td>NOT NULL</td><td>Nominal rincian tarif pembayaran</td></tr>
+                <tr><td class="field-name">status</td><td><span class="type-badge">VARCHAR(255)</span></td><td>DEFAULT 'PENDING_PAYMENT'</td><td>PENDING_PAYMENT, PAID, COMPLETED, CANCELLED</td></tr>
+                <tr><td class="field-name">checkedInAt</td><td><span class="type-badge">TIMESTAMP</span></td><td>NULLABLE</td><td>Waktu tiket di-scan masuk di dermaga/loket</td></tr>
+            </tbody>
+        </table>
+
+        <h3>7. Tabel: <code>payments</code></h3>
+        <p class="table-desc">Rekam jejak status pelunasan pembayaran (Payment Gateway Midtrans / Kasir Tunai Loket).</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Kolom</th>
+                    <th>Tipe Data</th>
+                    <th>Constraint</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="field-name">id</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="pk">PK</span></td><td>UUID pembayaran</td></tr>
+                <tr><td class="field-name">bookingId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> UNIQUE -> bookings.id</td><td>Relasi 1-to-1 ke booking</td></tr>
+                <tr><td class="field-name">method</td><td><span class="type-badge">VARCHAR(255)</span></td><td>NOT NULL</td><td>qris, bank_transfer, cash_loket</td></tr>
+                <tr><td class="field-name">amount</td><td><span class="type-badge">INT</span></td><td>NOT NULL</td><td>Nominal uang</td></tr>
+                <tr><td class="field-name">status</td><td><span class="type-badge">VARCHAR(255)</span></td><td>DEFAULT 'PENDING'</td><td>PENDING, PAID, EXPIRED</td></tr>
+                <tr><td class="field-name">reference</td><td><span class="type-badge">VARCHAR(255)</span></td><td>UNIQUE</td><td>ID referensi invoice gateway/kasir</td></tr>
+                <tr><td class="field-name">paidAt</td><td><span class="type-badge">TIMESTAMP</span></td><td>NULLABLE</td><td>Waktu konfirmasi lunas</td></tr>
+            </tbody>
+        </table>
+
+        <h3>8. Tabel: <code>tickets</code></h3>
+        <p class="table-desc">E-Tiket resmi dengan QR Code untuk validasi check-in pemindai (scanner) operator.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Kolom</th>
+                    <th>Tipe Data</th>
+                    <th>Constraint</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="field-name">id</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="pk">PK</span></td><td>UUID tiket</td></tr>
+                <tr><td class="field-name">bookingId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> UNIQUE -> bookings.id</td><td>Relasi 1-to-1 ke booking</td></tr>
+                <tr><td class="field-name">ticketCode</td><td><span class="type-badge">VARCHAR(255)</span></td><td>UNIQUE</td><td>Kode tiket fisik (cth: TCK-ABC123)</td></tr>
+                <tr><td class="field-name">qrPayload</td><td><span class="type-badge">TEXT</span></td><td>NOT NULL</td><td>Payload QR Code (PANTAIGO:PG-...)</td></tr>
+                <tr><td class="field-name">status</td><td><span class="type-badge">VARCHAR(255)</span></td><td>DEFAULT 'ACTIVE'</td><td>ACTIVE (Belum dipakai), USED (Selesai), EXPIRED</td></tr>
+                <tr><td class="field-name">issuedAt</td><td><span class="type-badge">TIMESTAMP</span></td><td>NULLABLE</td><td>Waktu tiket diterbitkan</td></tr>
+            </tbody>
+        </table>
+
+        <h3>9. Tabel: <code>reviews</code></h3>
+        <p class="table-desc">Ulasan, nilai rating bintang (1-5), dan testimoni wisatawan pasca berwisata.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Kolom</th>
+                    <th>Tipe Data</th>
+                    <th>Constraint</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="field-name">id</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="pk">PK</span></td><td>UUID review</td></tr>
+                <tr><td class="field-name">activityId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> -> activities.id</td><td>Wahana yang diulas</td></tr>
+                <tr><td class="field-name">userId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> -> users.id</td><td>Wisatawan pengulas</td></tr>
+                <tr><td class="field-name">bookingId</td><td><span class="type-badge">CHAR(36)</span></td><td><span class="fk">FK</span> UNIQUE -> bookings.id</td><td>Verifikasi pemesanan asli</td></tr>
+                <tr><td class="field-name">rating</td><td><span class="type-badge">INT</span></td><td>NOT NULL</td><td>Skala bintang 1 s.d 5</td></tr>
+                <tr><td class="field-name">comment</td><td><span class="type-badge">TEXT</span></td><td>NOT NULL</td><td>Isi testimoni pengalaman</td></tr>
+                <tr><td class="field-name">photos</td><td><span class="type-badge">JSON</span></td><td>NOT NULL</td><td>Lampiran foto dokumentasi</td></tr>
+            </tbody>
+        </table>
+
+        <h3>10. Tabel: <code>refunds</code>, <code>favorites</code>, & <code>notifications</code></h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tabel</th>
+                    <th>Kolom Kunci</th>
+                    <th>Foreign Key</th>
+                    <th>Fungsi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>refunds</strong></td>
+                    <td><code>id</code> (PK), <code>reason</code>, <code>amount</code>, <code>status</code></td>
+                    <td><code>bookingId</code>, <code>userId</code></td>
+                    <td>Pencatatan klaim pengembalian dana pembatalan tiket</td>
+                </tr>
+                <tr>
+                    <td><strong>favorites</strong></td>
+                    <td><code>userId</code> (PK), <code>activityId</code> (PK)</td>
+                    <td><code>userId</code>, <code>activityId</code></td>
+                    <td>Tabel perantara (Many-to-Many) wishlist destinasi simpanan user</td>
+                </tr>
+                <tr>
+                    <td><strong>withdrawals</strong></td>
+                    <td><code>id</code> (PK), <code>referenceCode</code>, <code>amount</code>, <code>status</code>, <code>disbursedAt</code></td>
+                    <td><code>partnerId</code></td>
+                    <td>Pencatatan transfer otomatis penarikan saldo bagi hasil ke rekening bank mitra</td>
+                </tr>
+                <tr>
+                    <td><strong>notifications</strong></td>
+                    <td><code>id</code> (PK), <code>title</code>, <code>body</code>, <code>read</code></td>
+                    <td><code>userId</code></td>
+                    <td>Pemberitahuan lonceng di dashboard pengguna</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>3. Aturan Integritas Relasional</h2>
+        <ul>
+            <li><strong>Foreign Key Cascading:</strong> Menghapus record induk (misal: destinasi atau akun) otomatis membersihkan data turunannya untuk menghindari <em>orphan record</em>.</li>
+            <li><strong>Relasi 1-ke-1 Transaksi:</strong> Setiap 1 record pada <code>bookings</code> hanya memiliki tepat 1 record di <code>payments</code> dan 1 record di <code>tickets</code> dengan <em>unique key constraint</em>.</li>
+            <li><strong>Keamanan Identitas:</strong> Seluruh Primary Key mengadopsi standar <strong>UUIDv4 (36 karakter)</strong> untuk mencegah serangan <em>Enumeration IDOR</em>.</li>
+        </ul>
+    </div>
+</body>
+</html>

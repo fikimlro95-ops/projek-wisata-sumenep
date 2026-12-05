@@ -1,0 +1,1411 @@
+[
+  {
+    "no": 1,
+    "partner": {
+      "name": "Balai Pelestari Keraton & Museum Sumenep",
+      "ownerName": "R.P. Abdurrahman",
+      "email": "mitra.keraton@pantaigo.id",
+      "phone": "081234567001",
+      "password": "password123",
+      "location": "Kec. Kota, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Keraton Sumenep & Museum Keraton di Kec. Kota, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "balai-pelestari-keraton-dan-museum-sumenep"
+    },
+    "destination": {
+      "slug": "wisata-keraton-sumenep-dan-museum-keraton",
+      "name": "Keraton Sumenep & Museum Keraton",
+      "city": "Sumenep (Kota)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Istana bekas kerajaan Sumenep; museum menyimpan pusaka, perabot kerajaan, dan daftar raja & bupati Sumenep. Arsitektur campuran Jawa, Eropa, Tionghoa. (Tips: Ikon utama kota; mudah dicapai dengan jalan kaki dari alun-alun)",
+      "image": "https://images.unsplash.com/photo-1590059390047-51f3353592eb?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 62,
+      "lat": -7.0062,
+      "lng": 113.8655,
+      "jarakKm": "0",
+      "estimasiMenit": "0",
+      "modaAkses": "Jalan darat, di pusat kota (Jl. Dr. Soetomo)",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-1-tiket-masuk-dan-tur-edukasi-keraton-sumenep",
+      "name": "Tiket Masuk & Tur Edukasi Keraton Sumenep",
+      "category": "TOUR",
+      "description": "Istana bekas kerajaan Sumenep; museum menyimpan pusaka, perabot kerajaan, dan daftar raja & bupati Sumenep. Arsitektur campuran Jawa, Eropa, Tionghoa. Jarak dari pusat kota Sumenep: 0 km (estimasi 0 menit via Jalan darat, di pusat kota (Jl. Dr. Soetomo)).",
+      "price": 10000,
+      "durationMin": 90,
+      "capacityPerSlot": 30,
+      "minParticipants": 1,
+      "badge": "Wisata Sejarah",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 75,
+      "images": [
+        "https://images.unsplash.com/photo-1590059390047-51f3353592eb?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Akses Museum Keraton & Kereta Kencana",
+        "Pemandu Sejarah Lokal",
+        "Brosur Silsilah Bangsawan Sumenep"
+      ],
+      "safety": [
+        "Dilarang menyentuh benda pusaka tanpa izin",
+        "Jaga kesopanan berpakaian"
+      ]
+    }
+  },
+  {
+    "no": 2,
+    "partner": {
+      "name": "Pengelola Cagar Budaya Taman Sare",
+      "ownerName": "Siti Maryam",
+      "email": "mitra.tamansare@pantaigo.id",
+      "phone": "081234567002",
+      "password": "password123",
+      "location": "Kec. Kota, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Taman Sare (Tamansari) di Kec. Kota, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "pengelola-cagar-budaya-taman-sare"
+    },
+    "destination": {
+      "slug": "wisata-taman-sare-tamansari",
+      "name": "Taman Sare (Tamansari)",
+      "city": "Sumenep (Kota)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Kolam/taman bersejarah di area belakang Keraton, populer untuk foto. (Tips: Satu kawasan dengan Keraton)",
+      "image": "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 74,
+      "lat": -7.0075,
+      "lng": 113.866,
+      "jarakKm": "0.3",
+      "estimasiMenit": "3",
+      "modaAkses": "Jalan darat",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-2-tiket-masuk-kolam-bersejarah-taman-sare",
+      "name": "Tiket Masuk Kolam Bersejarah Taman Sare",
+      "category": "TOUR",
+      "description": "Kolam/taman bersejarah di area belakang Keraton, populer untuk foto. Jarak dari pusat kota Sumenep: 0.3 km (estimasi 3 menit via Jalan darat).",
+      "price": 5000,
+      "durationMin": 45,
+      "capacityPerSlot": 20,
+      "minParticipants": 1,
+      "badge": "Cagar Budaya",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 90,
+      "images": [
+        "https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Tiket Masuk Area Taman Sare",
+        "Akses Kolam & Gazebo",
+        "Spot Foto Estetik"
+      ],
+      "safety": [
+        "Hati-hati lantai licin di sekitar kolam pemandian",
+        "Dilarang membuang sampah ke dalam kolam"
+      ]
+    }
+  },
+  {
+    "no": 3,
+    "partner": {
+      "name": "Ta'mir & Pemandu Religi Masjid Jami'",
+      "ownerName": "K.H. Zainal Arifin",
+      "email": "mitra.masjidjami@pantaigo.id",
+      "phone": "081234567003",
+      "password": "password123",
+      "location": "Kec. Kota, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Masjid Jami' Sumenep di Kec. Kota, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "tamir-dan-pemandu-religi-masjid-jami"
+    },
+    "destination": {
+      "slug": "wisata-masjid-jami-sumenep",
+      "name": "Masjid Jami' Sumenep",
+      "city": "Sumenep (Kota)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Masjid agung bersejarah dengan perpaduan arsitektur Jawa, Tiongkok, dan Eropa; destinasi religi terdekat dari pusat kota. (Tips: Dekat alun-alun dan Keraton; jaga adab berpakaian)",
+      "image": "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 86,
+      "lat": -7.006,
+      "lng": 113.861,
+      "jarakKm": "0.65",
+      "estimasiMenit": "3",
+      "modaAkses": "Jalan darat",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-3-tur-arsitektur-dan-religi-masjid-jami-sumenep",
+      "name": "Tur Arsitektur & Religi Masjid Jami' Sumenep",
+      "category": "TOUR",
+      "description": "Masjid agung bersejarah dengan perpaduan arsitektur Jawa, Tiongkok, dan Eropa; destinasi religi terdekat dari pusat kota. Jarak dari pusat kota Sumenep: 0.65 km (estimasi 3 menit via Jalan darat).",
+      "price": 5000,
+      "durationMin": 45,
+      "capacityPerSlot": 40,
+      "minParticipants": 1,
+      "badge": "Wisata Religi",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 105,
+      "images": [
+        "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1590059390047-51f3353592eb?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Infaq Pemeliharaan Masjid",
+        "Pemandu Sejarah Akulturasi Arsitektur",
+        "Air Mineral"
+      ],
+      "safety": [
+        "Wajib berbusana sopan dan menutup aurat",
+        "Menjaga ketenangan ibadah"
+      ]
+    }
+  },
+  {
+    "no": 4,
+    "partner": {
+      "name": "Paguyuban Rekreasi Alun-alun Sumenep",
+      "ownerName": "Herman Susanto",
+      "email": "mitra.alunalun@pantaigo.id",
+      "phone": "081234567004",
+      "password": "password123",
+      "location": "Kec. Kota, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Alun-alun Sumenep di Kec. Kota, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "paguyuban-rekreasi-alun-alun-sumenep"
+    },
+    "destination": {
+      "slug": "wisata-alun-alun-sumenep",
+      "name": "Alun-alun Sumenep",
+      "city": "Sumenep (Kota)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Ruang terbuka kota di dekat Keraton dan Masjid Jami'; tempat bersantai dan jajan malam. (Tips: Titik awal city tour dalam kota)",
+      "image": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 98,
+      "lat": -7.0058,
+      "lng": 113.8632,
+      "jarakKm": "0.5",
+      "estimasiMenit": "3",
+      "modaAkses": "Jalan darat",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-4-sewa-sepeda-listrik-dan-wahana-alun-alun-sumenep",
+      "name": "Sewa Sepeda Listrik & Wahana Alun-alun Sumenep",
+      "category": "WATER_SPORT",
+      "description": "Ruang terbuka kota di dekat Keraton dan Masjid Jami'; tempat bersantai dan jajan malam. Jarak dari pusat kota Sumenep: 0.5 km (estimasi 3 menit via Jalan darat).",
+      "price": 15000,
+      "durationMin": 30,
+      "capacityPerSlot": 15,
+      "minParticipants": 1,
+      "badge": "Rekreasi Kota",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 120,
+      "images": [
+        "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Unit Sepeda Listrik / Skuter Matic",
+        "Helm Anak & Dewasa",
+        "Akses Jalur Khusus Alun-alun"
+      ],
+      "safety": [
+        "Kecepatan dibatasi 15 km/jam",
+        "Gunakan jalur yang telah ditentukan"
+      ]
+    }
+  },
+  {
+    "no": 5,
+    "partner": {
+      "name": "Yayasan Pengelola Makam Asta Tinggi",
+      "ownerName": "R.B. Mukhlis",
+      "email": "mitra.astatinggi@pantaigo.id",
+      "phone": "081234567005",
+      "password": "password123",
+      "location": "Kec. Kota, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Asta Tinggi (Makam Raja-raja Sumenep) di Kec. Kota, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "yayasan-pengelola-makam-asta-tinggi"
+    },
+    "destination": {
+      "slug": "wisata-asta-tinggi-makam-raja-raja-sumenep",
+      "name": "Asta Tinggi (Makam Raja-raja Sumenep)",
+      "city": "Sumenep (Kota)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Kompleks pemakaman raja dan bangsawan Sumenep di area perbukitan; tujuan ziarah. (Tips: Jaga adab ziarah; koordinat perkiraan)",
+      "image": "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 110,
+      "lat": -6.999,
+      "lng": 113.883,
+      "jarakKm": "3",
+      "estimasiMenit": "10",
+      "modaAkses": "Jalan darat",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-5-ziarah-budaya-dan-wisata-religi-asta-tinggi",
+      "name": "Ziarah Budaya & Wisata Religi Asta Tinggi",
+      "category": "TOUR",
+      "description": "Kompleks pemakaman raja dan bangsawan Sumenep di area perbukitan; tujuan ziarah. Jarak dari pusat kota Sumenep: 3 km (estimasi 10 menit via Jalan darat).",
+      "price": 10000,
+      "durationMin": 60,
+      "capacityPerSlot": 25,
+      "minParticipants": 1,
+      "badge": "Ziarah & Religi",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 135,
+      "images": [
+        "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1590059390047-51f3353592eb?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Pemandu Ziarah Makam Para Raja",
+        "Buku Panduan Doa & Sejarah",
+        "Kupon Parkir"
+      ],
+      "safety": [
+        "Jaga adab kesopanan dan kesucian area makam",
+        "Lepas alas kaki saat memasuki cungkup"
+      ]
+    }
+  },
+  {
+    "no": 6,
+    "partner": {
+      "name": "Kalianget Heritage Community",
+      "ownerName": "Budi Hartono",
+      "email": "mitra.kotatua@pantaigo.id",
+      "phone": "081234567006",
+      "password": "password123",
+      "location": "Kec. Kalianget, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Kota Tua Kalianget & Pabrik Garam di Kec. Kalianget, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "kalianget-heritage-community"
+    },
+    "destination": {
+      "slug": "wisata-kota-tua-kalianget-dan-pabrik-garam",
+      "name": "Kota Tua Kalianget & Pabrik Garam",
+      "city": "Sumenep (Kalianget)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Kawasan peninggalan era kolonial: bangunan tua, bekas pabrik/gudang garam, dan hamparan tambak garam. (Tips: Gerbang pelabuhan ke pulau-pulau (Pelabuhan Kalianget))",
+      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 122,
+      "lat": -7.0535,
+      "lng": 113.9285,
+      "jarakKm": "11",
+      "estimasiMenit": "25",
+      "modaAkses": "Jalan darat",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-6-heritage-walking-tour-kota-tua-kalianget-dan-pabrik-garam",
+      "name": "Heritage Walking Tour Kota Tua Kalianget & Pabrik Garam",
+      "category": "TOUR",
+      "description": "Kawasan peninggalan era kolonial: bangunan tua, bekas pabrik/gudang garam, dan hamparan tambak garam. Jarak dari pusat kota Sumenep: 11 km (estimasi 25 menit via Jalan darat).",
+      "price": 25000,
+      "durationMin": 90,
+      "capacityPerSlot": 15,
+      "minParticipants": 1,
+      "badge": "Heritage Kolonial",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 150,
+      "images": [
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Pemandu Bangunan Bersejarah Belanda",
+        "Kunjungan Tambak Garam Tertua",
+        "Air Kelapa Muda"
+      ],
+      "safety": [
+        "Gunakan alas kaki yang nyaman",
+        "Kenakan topi atau payung pelindung matahari"
+      ]
+    }
+  },
+  {
+    "no": 7,
+    "partner": {
+      "name": "Pengelola Wisata Rekreasi Lososa",
+      "ownerName": "Drs. Hendro Wibowo",
+      "email": "mitra.lososa@pantaigo.id",
+      "phone": "081234567007",
+      "password": "password123",
+      "location": "Kec. Kalianget, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Taman Lososa (Pemandian & Kolam Renang) di Kec. Kalianget, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "pengelola-wisata-rekreasi-lososa"
+    },
+    "destination": {
+      "slug": "wisata-taman-lososa-pemandian-dan-kolam-renang",
+      "name": "Taman Lososa (Pemandian & Kolam Renang)",
+      "city": "Sumenep (Kalianget)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Kolam renang dan pemandian anak dengan pemandangan pantai; ada kafe. Wahana air untuk keluarga. (Tips: Cocok untuk liburan keluarga; buka 2019)",
+      "image": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 134,
+      "lat": -7.056,
+      "lng": 113.93,
+      "jarakKm": "11",
+      "estimasiMenit": "25",
+      "modaAkses": "Jalan darat",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-7-tiket-wahana-kolam-renang-dan-pemandian-lososa",
+      "name": "Tiket Wahana Kolam Renang & Pemandian Lososa",
+      "category": "WATER_SPORT",
+      "description": "Kolam renang dan pemandian anak dengan pemandangan pantai; ada kafe. Wahana air untuk keluarga. Jarak dari pusat kota Sumenep: 11 km (estimasi 25 menit via Jalan darat).",
+      "price": 20000,
+      "durationMin": 120,
+      "capacityPerSlot": 30,
+      "minParticipants": 1,
+      "badge": "Wahana Air Keluarga",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 165,
+      "images": [
+        "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Tiket Masuk Kolam Dewasa & Anak",
+        "Akses Gazebo Pantai",
+        "Kamar Bilas Air Bersih"
+      ],
+      "safety": [
+        "Anak di bawah 6 tahun wajib didampingi orang tua",
+        "Gunakan pakaian renang yang layak"
+      ]
+    }
+  },
+  {
+    "no": 8,
+    "partner": {
+      "name": "Paguyuban Empu Keris Aeng Tong-tong",
+      "ownerName": "Empu Sanusi",
+      "email": "mitra.aengtongtong@pantaigo.id",
+      "phone": "081234567008",
+      "password": "password123",
+      "location": "Kec. Saronggi, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Desa Wisata Keris Aeng Tong-tong di Kec. Saronggi, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "paguyuban-empu-keris-aeng-tong-tong"
+    },
+    "destination": {
+      "slug": "wisata-desa-wisata-keris-aeng-tong-tong",
+      "name": "Desa Wisata Keris Aeng Tong-tong",
+      "city": "Sumenep (Saronggi)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Sentra pembuatan keris (empu); bisa melihat proses tempa dan membeli keris/souvenir. (Tips: Koordinat perkiraan (verifikasi saat berangkat))",
+      "image": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 146,
+      "lat": -7.045,
+      "lng": 113.88,
+      "jarakKm": "8",
+      "estimasiMenit": "20",
+      "modaAkses": "Jalan darat",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-8-workshop-menempa-dan-edukasi-budaya-keris-aeng-tong-tong",
+      "name": "Workshop Menempa & Edukasi Budaya Keris Aeng Tong-tong",
+      "category": "TOUR",
+      "description": "Sentra pembuatan keris (empu); bisa melihat proses tempa dan membeli keris/souvenir. Jarak dari pusat kota Sumenep: 8 km (estimasi 20 menit via Jalan darat).",
+      "price": 35000,
+      "durationMin": 90,
+      "capacityPerSlot": 12,
+      "minParticipants": 1,
+      "badge": "Warisan UNESCO",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 180,
+      "images": [
+        "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1590059390047-51f3353592eb?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Praktik Tempa Besi Keris Bersama Empu",
+        "Penjelasan Filosofi Pamor & Dapur",
+        "Souvenir Miniatur Keris"
+      ],
+      "safety": [
+        "Wajib menggunakan sarung tangan pelindung saat di dekat tungku api",
+        "Jaga jarak aman dari percikan tempa"
+      ]
+    }
+  },
+  {
+    "no": 9,
+    "partner": {
+      "name": "Pokdarwis Pantai Slopeng",
+      "ownerName": "Supriyadi",
+      "email": "mitra.slopeng@pantaigo.id",
+      "phone": "081234567009",
+      "password": "password123",
+      "location": "Kec. Dasuk, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pantai Slopeng di Kec. Dasuk, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "pokdarwis-pantai-slopeng"
+    },
+    "destination": {
+      "slug": "wisata-pantai-slopeng",
+      "name": "Pantai Slopeng",
+      "city": "Sumenep (Dasuk)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Pantai berpasir putih keemasan dengan gumuk pasir dan pohon cemara; spot foto, sunrise/sunset, kuliner seafood. (Tips: Akses mudah, relatif lebih sepi)",
+      "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 158,
+      "lat": -6.892,
+      "lng": 113.88,
+      "jarakKm": "21",
+      "estimasiMenit": "35",
+      "modaAkses": "Mobil/motor",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-9-atv-safari-dan-sandboarding-gumuk-pasir-pantai-slopeng",
+      "name": "ATV Safari & Sandboarding Gumuk Pasir Pantai Slopeng",
+      "category": "ATV",
+      "description": "Pantai berpasir putih keemasan dengan gumuk pasir dan pohon cemara; spot foto, sunrise/sunset, kuliner seafood. Jarak dari pusat kota Sumenep: 21 km (estimasi 35 menit via Mobil/motor).",
+      "price": 45000,
+      "durationMin": 30,
+      "capacityPerSlot": 10,
+      "minParticipants": 1,
+      "badge": "Gumuk Pasir",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 195,
+      "images": [
+        "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Unit ATV 150cc Siap Pakai",
+        "Papan Sandboarding Khusus Pasir",
+        "Helm Pelindung & Goggle"
+      ],
+      "safety": [
+        "Wajib memakai helm pengaman",
+        "Patuhi batas wilayah berkendara"
+      ]
+    }
+  },
+  {
+    "no": 10,
+    "partner": {
+      "name": "Pokdarwis Pantai Lombang",
+      "ownerName": "H. Ahmad Fauzi",
+      "email": "mitra.lombang@pantaigo.id",
+      "phone": "081234567010",
+      "password": "password123",
+      "location": "Kec. Batang-Batang, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pantai Lombang di Kec. Batang-Batang, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "pokdarwis-pantai-lombang"
+    },
+    "destination": {
+      "slug": "wisata-pantai-lombang",
+      "name": "Pantai Lombang",
+      "city": "Sumenep (Batang-Batang)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Pantai dengan hamparan pasir putih dan hutan cemara udang; suasana teduh, cocok piknik dan berkemah. (Tips: Jarak di berbagai sumber 25-30 km; ikon wisata Sumenep)",
+      "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 170,
+      "lat": -6.902,
+      "lng": 113.992,
+      "jarakKm": "30",
+      "estimasiMenit": "40",
+      "modaAkses": "Mobil/motor",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-10-sewa-atv-dan-jelajah-hutan-cemara-udang-pantai-lombang",
+      "name": "Sewa ATV & Jelajah Hutan Cemara Udang Pantai Lombang",
+      "category": "ATV",
+      "description": "Pantai dengan hamparan pasir putih dan hutan cemara udang; suasana teduh, cocok piknik dan berkemah. Jarak dari pusat kota Sumenep: 30 km (estimasi 40 menit via Mobil/motor).",
+      "price": 50000,
+      "durationMin": 30,
+      "capacityPerSlot": 10,
+      "minParticipants": 1,
+      "badge": "Hutan Cemara",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 210,
+      "images": [
+        "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Unit ATV Matic Bertenaga",
+        "Helm Pengaman & Panduan Rute",
+        "Dokumentasi Foto"
+      ],
+      "safety": [
+        "Wajib mengenakan helm",
+        "Anak kecil wajib berboncengan dengan orang dewasa"
+      ]
+    }
+  },
+  {
+    "no": 11,
+    "partner": {
+      "name": "Komunitas Budaya Kasur Pasir Lombang",
+      "ownerName": "Mulyadi",
+      "email": "mitra.kampungpasir@pantaigo.id",
+      "phone": "081234567011",
+      "password": "password123",
+      "location": "Kec. Batang-Batang, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Kampung Pasir Lombang (Ranjang Pasir) di Kec. Batang-Batang, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "komunitas-budaya-kasur-pasir-lombang"
+    },
+    "destination": {
+      "slug": "wisata-kampung-pasir-lombang-ranjang-pasir",
+      "name": "Kampung Pasir Lombang (Ranjang Pasir)",
+      "city": "Sumenep (Batang-Batang)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Tradisi unik tidur/berbaring di hamparan pasir halus yang dipercaya menyegarkan tubuh. (Tips: Berdekatan dengan Pantai Lombang)",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 182,
+      "lat": -6.905,
+      "lng": 113.985,
+      "jarakKm": "30",
+      "estimasiMenit": "40",
+      "modaAkses": "Mobil/motor",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-11-sensasi-tradisi-kasur-pasir-alami-kampung-lombang",
+      "name": "Sensasi Tradisi Kasur Pasir Alami Kampung Lombang",
+      "category": "TOUR",
+      "description": "Tradisi unik tidur/berbaring di hamparan pasir halus yang dipercaya menyegarkan tubuh. Jarak dari pusat kota Sumenep: 30 km (estimasi 40 menit via Mobil/motor).",
+      "price": 20000,
+      "durationMin": 60,
+      "capacityPerSlot": 15,
+      "minParticipants": 1,
+      "badge": "Tradisi Unik",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 225,
+      "images": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1470246973918-29a93221c455?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Sesi Terapi Tidur di Pasir Halus",
+        "Edukasi Khasiat Pasir Bagi Tubuh",
+        "Teh Hangat Tradisional"
+      ],
+      "safety": [
+        "Gunakan pakaian santai",
+        "Bilas air tawar setelah sesi selesai"
+      ]
+    }
+  },
+  {
+    "no": 12,
+    "partner": {
+      "name": "Pengelola Wisata Bukit Panjalin",
+      "ownerName": "Sukardi",
+      "email": "mitra.panjalin@pantaigo.id",
+      "phone": "081234567012",
+      "password": "password123",
+      "location": "Kec. Batu Putih, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Bukit Panjalin (Bukit Kapur) di Kec. Batu Putih, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "pengelola-wisata-bukit-panjalin"
+    },
+    "destination": {
+      "slug": "wisata-bukit-panjalin-bukit-kapur",
+      "name": "Bukit Panjalin (Bukit Kapur)",
+      "city": "Sumenep (Batu Putih)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Area bekas tambang batu kapur dengan lanskap indah dan spot foto ikonik; Desa Badur. (Tips: Menuju arah utara dari kota)",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 194,
+      "lat": -6.93,
+      "lng": 113.78,
+      "jarakKm": "30",
+      "estimasiMenit": "50",
+      "modaAkses": "Mobil/motor",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-12-tiket-wisata-eksotis-tebing-kapur-bukit-panjalin",
+      "name": "Tiket Wisata Eksotis Tebing Kapur Bukit Panjalin",
+      "category": "TOUR",
+      "description": "Area bekas tambang batu kapur dengan lanskap indah dan spot foto ikonik; Desa Badur. Jarak dari pusat kota Sumenep: 30 km (estimasi 50 menit via Mobil/motor).",
+      "price": 15000,
+      "durationMin": 60,
+      "capacityPerSlot": 20,
+      "minParticipants": 1,
+      "badge": "Spot Foto Eksotis",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 240,
+      "images": [
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Tiket Masuk Kawasan Tebing Kapur",
+        "Akses Semua Spot Foto Instagramable",
+        "Kupon Parkir"
+      ],
+      "safety": [
+        "Hati-hati di tepian jurang tebing kapur",
+        "Gunakan sepatu anti selip"
+      ]
+    }
+  },
+  {
+    "no": 13,
+    "partner": {
+      "name": "Pokdarwis Bukit Tinggi Daramsita",
+      "ownerName": "Wahyu Hidayat",
+      "email": "mitra.daramsita@pantaigo.id",
+      "phone": "081234567013",
+      "password": "password123",
+      "location": "Kec. Lenteng, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Bukit Tinggi Daramsita di Kec. Lenteng, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "pokdarwis-bukit-tinggi-daramsita"
+    },
+    "destination": {
+      "slug": "wisata-bukit-tinggi-daramsita",
+      "name": "Bukit Tinggi Daramsita",
+      "city": "Sumenep (Lenteng)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Wisata bukit baru (dibuka 2019) dengan pemandangan Sumenep dari ketinggian. (Tips: Kecamatan, jarak, dan koordinat PERKIRAAN)",
+      "image": "https://images.unsplash.com/photo-1470246973918-29a93221c455?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 206,
+      "lat": -7.0,
+      "lng": 113.72,
+      "jarakKm": "17",
+      "estimasiMenit": "35",
+      "modaAkses": "Mobil/motor",
+      "penyeberangan": "-"
+    },
+    "activity": {
+      "slug": "act-13-tiket-masuk-dan-spot-sunrise-bukit-tinggi-daramsita",
+      "name": "Tiket Masuk & Spot Sunrise Bukit Tinggi Daramsita",
+      "category": "TOUR",
+      "description": "Wisata bukit baru (dibuka 2019) dengan pemandangan Sumenep dari ketinggian. Jarak dari pusat kota Sumenep: 17 km (estimasi 35 menit via Mobil/motor).",
+      "price": 15000,
+      "durationMin": 60,
+      "capacityPerSlot": 20,
+      "minParticipants": 1,
+      "badge": "Panorama Bukit",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 255,
+      "images": [
+        "https://images.unsplash.com/photo-1470246973918-29a93221c455?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Tiket Masuk Puncak Bukit",
+        "Akses Gardu Pandang 360 Derajat",
+        "Spot Foto Sayap & Rumah Pohon"
+      ],
+      "safety": [
+        "Berhati-hati saat menaiki tangga gardu pandang"
+      ]
+    }
+  },
+  {
+    "no": 14,
+    "partner": {
+      "name": "Giligenting Bahari Tour",
+      "ownerName": "Bambang Irawan",
+      "email": "mitra.sembilan@pantaigo.id",
+      "phone": "081234567014",
+      "password": "password123",
+      "location": "Kec. Giligenting, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pantai Sembilan (Giligenting) di Kec. Giligenting, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "giligenting-bahari-tour"
+    },
+    "destination": {
+      "slug": "wisata-pantai-sembilan-giligenting",
+      "name": "Pantai Sembilan (Giligenting)",
+      "city": "Sumenep (Giligenting)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Cekungan pasir putih berbentuk angka sembilan; air biru, banyak dikunjungi wisman. (Tips: Wajib menyeberang laut; Desa Bringsang)",
+      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 218,
+      "lat": -7.128,
+      "lng": 113.956,
+      "jarakKm": "11",
+      "estimasiMenit": "25",
+      "modaAkses": "Jalan darat ke Pelabuhan Tanjung, lanjut kapal",
+      "penyeberangan": "Pelabuhan Tanjung - Pelabuhan Bringsang (+/-30-45 menit, estimasi)"
+    },
+    "activity": {
+      "slug": "act-14-banana-boat-dan-watersport-teluk-pantai-sembilan",
+      "name": "Banana Boat & Watersport Teluk Pantai Sembilan",
+      "category": "BANANA_BOAT",
+      "description": "Cekungan pasir putih berbentuk angka sembilan; air biru, banyak dikunjungi wisman. Jarak dari pusat kota Sumenep: 11 km (estimasi 25 menit via Jalan darat ke Pelabuhan Tanjung, lanjut kapal). Penyeberangan laut: Pelabuhan Tanjung - Pelabuhan Bringsang (+/-30-45 menit, estimasi).",
+      "price": 35000,
+      "durationMin": 20,
+      "capacityPerSlot": 8,
+      "minParticipants": 1,
+      "badge": "Pantai Angka 9",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 270,
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Unit Banana Boat & Speedboat Penarik",
+        "Life Jacket Pelampung Standar Internasional",
+        "Bilas Air Bersih"
+      ],
+      "safety": [
+        "Wajib mengenakan pelampung terkancing rapat",
+        "Bisa berenang atau tenang saat di air laut"
+      ]
+    }
+  },
+  {
+    "no": 15,
+    "partner": {
+      "name": "Giliyang Oxygen Tour",
+      "ownerName": "M. Mansur",
+      "email": "mitra.giliyang@pantaigo.id",
+      "phone": "081234567015",
+      "password": "password123",
+      "location": "Kec. Dungkek, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pulau Giliyang (Gili Iyang) - Oksigen Murni di Kec. Dungkek, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "giliyang-oxygen-tour"
+    },
+    "destination": {
+      "slug": "wisata-pulau-giliyang-gili-iyang---oksigen-murni",
+      "name": "Pulau Giliyang (Gili Iyang) - Oksigen Murni",
+      "city": "Sumenep (Dungkek)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Pulau dengan kadar oksigen sangat tinggi; warga dikenal sehat dan berumur panjang. Cocok relaksasi dan terapi pernapasan. (Tips: Titik koordinat = titik pulau)",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 230,
+      "lat": -6.983,
+      "lng": 114.183,
+      "jarakKm": "35",
+      "estimasiMenit": "60",
+      "modaAkses": "Jalan darat, lanjut kapal",
+      "penyeberangan": "Kapal dari Dungkek (+/-30-45 menit, estimasi)"
+    },
+    "activity": {
+      "slug": "act-15-paket-tur-terapi-oksigen-murni-215%-pulau-giliyang",
+      "name": "Paket Tur Terapi Oksigen Murni 21.5% Pulau Giliyang",
+      "category": "TOUR",
+      "description": "Pulau dengan kadar oksigen sangat tinggi; warga dikenal sehat dan berumur panjang. Cocok relaksasi dan terapi pernapasan. Jarak dari pusat kota Sumenep: 35 km (estimasi 60 menit via Jalan darat, lanjut kapal). Penyeberangan laut: Kapal dari Dungkek (+/-30-45 menit, estimasi).",
+      "price": 85000,
+      "durationMin": 180,
+      "capacityPerSlot": 12,
+      "minParticipants": 1,
+      "badge": "Oksigen 21.5%",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 285,
+      "images": [
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Keliling Pulau Naik Motor Roda 3 (Dorkas)",
+        "Kunjungan Titik Oksigen Tertinggi Dunia",
+        "Kelapa Muda Segar"
+      ],
+      "safety": [
+        "Sangat aman untuk lansia dan terapi pernapasan"
+      ]
+    }
+  },
+  {
+    "no": 16,
+    "partner": {
+      "name": "Pokdarwis Pantai Ropet Giliyang",
+      "ownerName": "Achmad Subroto",
+      "email": "mitra.ropet@pantaigo.id",
+      "phone": "081234567016",
+      "password": "password123",
+      "location": "Kec. Dungkek, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pantai Ropet (Giliyang) di Kec. Dungkek, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "pokdarwis-pantai-ropet-giliyang"
+    },
+    "destination": {
+      "slug": "wisata-pantai-ropet-giliyang",
+      "name": "Pantai Ropet (Giliyang)",
+      "city": "Sumenep (Dungkek)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Pantai di Pulau Giliyang. (Tips: Koordinat = titik pulau (tidak spesifik))",
+      "image": "https://images.unsplash.com/photo-1544551763-77ef2d0cf96c?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 242,
+      "lat": -6.983,
+      "lng": 114.183,
+      "jarakKm": "35",
+      "estimasiMenit": "60",
+      "modaAkses": "Jalan darat, lanjut kapal",
+      "penyeberangan": "Kapal dari Dungkek"
+    },
+    "activity": {
+      "slug": "act-16-snorkeling-dan-menikmati-karang-alami-pantai-ropet-giliyang",
+      "name": "Snorkeling & Menikmati Karang Alami Pantai Ropet Giliyang",
+      "category": "SNORKELING",
+      "description": "Pantai di Pulau Giliyang. Jarak dari pusat kota Sumenep: 35 km (estimasi 60 menit via Jalan darat, lanjut kapal). Penyeberangan laut: Kapal dari Dungkek.",
+      "price": 30000,
+      "durationMin": 60,
+      "capacityPerSlot": 10,
+      "minParticipants": 1,
+      "badge": "Karang Alami",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 300,
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-77ef2d0cf96c?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Masker Snorkel & Fin Kaki Katak",
+        "Pelampung Keselamatan",
+        "Pemandu Laut Lokal"
+      ],
+      "safety": [
+        "Dilarang menginjak terumbu karang hidup"
+      ]
+    }
+  },
+  {
+    "no": 17,
+    "partner": {
+      "name": "Batu Cangge Adventure",
+      "ownerName": "Lukman Hakim",
+      "email": "mitra.batucangge@pantaigo.id",
+      "phone": "081234567017",
+      "password": "password123",
+      "location": "Kec. Dungkek, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pantai Batu Cangge (Giliyang) di Kec. Dungkek, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "batu-cangge-adventure"
+    },
+    "destination": {
+      "slug": "wisata-pantai-batu-cangge-giliyang",
+      "name": "Pantai Batu Cangge (Giliyang)",
+      "city": "Sumenep (Dungkek)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Pantai berbatu di Pulau Giliyang. (Tips: Koordinat = titik pulau (tidak spesifik))",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 254,
+      "lat": -6.983,
+      "lng": 114.183,
+      "jarakKm": "35",
+      "estimasiMenit": "60",
+      "modaAkses": "Jalan darat, lanjut kapal",
+      "penyeberangan": "Kapal dari Dungkek"
+    },
+    "activity": {
+      "slug": "act-17-eksplorasi-tebing-dan-karang-pantai-batu-cangge-giliyang",
+      "name": "Eksplorasi Tebing & Karang Pantai Batu Cangge Giliyang",
+      "category": "TOUR",
+      "description": "Pantai berbatu di Pulau Giliyang. Jarak dari pusat kota Sumenep: 35 km (estimasi 60 menit via Jalan darat, lanjut kapal). Penyeberangan laut: Kapal dari Dungkek.",
+      "price": 25000,
+      "durationMin": 60,
+      "capacityPerSlot": 15,
+      "minParticipants": 1,
+      "badge": "Tebing Karang",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 315,
+      "images": [
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Tiket Masuk Jalur Tebing Karang",
+        "Pemandu Jalur Pantai",
+        "Spot Foto Sunset Terbaik"
+      ],
+      "safety": [
+        "Gunakan sandal/sepatu gunung yang tidak licin"
+      ]
+    }
+  },
+  {
+    "no": 18,
+    "partner": {
+      "name": "Pemandu Geowisata Gua Air Giliyang",
+      "ownerName": "Haris Munandar",
+      "email": "mitra.guaair@pantaigo.id",
+      "phone": "081234567018",
+      "password": "password123",
+      "location": "Kec. Dungkek, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Gua Air (Giliyang) di Kec. Dungkek, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "pemandu-geowisata-gua-air-giliyang"
+    },
+    "destination": {
+      "slug": "wisata-gua-air-giliyang",
+      "name": "Gua Air (Giliyang)",
+      "city": "Sumenep (Dungkek)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Gua alami di Pulau Giliyang. (Tips: Koordinat = titik pulau (tidak spesifik))",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 266,
+      "lat": -6.983,
+      "lng": 114.183,
+      "jarakKm": "35",
+      "estimasiMenit": "60",
+      "modaAkses": "Jalan darat, lanjut kapal",
+      "penyeberangan": "Kapal dari Dungkek"
+    },
+    "activity": {
+      "slug": "act-18-susur-celah-stalaktit-dan-kolam-alami-gua-air-giliyang",
+      "name": "Susur Celah Stalaktit & Kolam Alami Gua Air Giliyang",
+      "category": "TOUR",
+      "description": "Gua alami di Pulau Giliyang. Jarak dari pusat kota Sumenep: 35 km (estimasi 60 menit via Jalan darat, lanjut kapal). Penyeberangan laut: Kapal dari Dungkek.",
+      "price": 25000,
+      "durationMin": 45,
+      "capacityPerSlot": 10,
+      "minParticipants": 1,
+      "badge": "Gua Alami",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 330,
+      "images": [
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Senter Kepala (Headlamp)",
+        "Pemandu Susur Gua Berpengalaman",
+        "Tiket Masuk Konservasi Gua"
+      ],
+      "safety": [
+        "Hati-hati tetesan air dan bebatuan stalaktit"
+      ]
+    }
+  },
+  {
+    "no": 19,
+    "partner": {
+      "name": "Geowisata Gua Sarepa",
+      "ownerName": "Zainuddin",
+      "email": "mitra.guasarepa@pantaigo.id",
+      "phone": "081234567019",
+      "password": "password123",
+      "location": "Kec. Dungkek, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Gua Sarepa (Giliyang) di Kec. Dungkek, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "geowisata-gua-sarepa"
+    },
+    "destination": {
+      "slug": "wisata-gua-sarepa-giliyang",
+      "name": "Gua Sarepa (Giliyang)",
+      "city": "Sumenep (Dungkek)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Gua alami di Pulau Giliyang. (Tips: Koordinat = titik pulau (tidak spesifik))",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 278,
+      "lat": -6.983,
+      "lng": 114.183,
+      "jarakKm": "35",
+      "estimasiMenit": "60",
+      "modaAkses": "Jalan darat, lanjut kapal",
+      "penyeberangan": "Kapal dari Dungkek"
+    },
+    "activity": {
+      "slug": "act-19-ekspedisi-sejarah-dan-geologi-gua-sarepa-giliyang",
+      "name": "Ekspedisi Sejarah & Geologi Gua Sarepa Giliyang",
+      "category": "TOUR",
+      "description": "Gua alami di Pulau Giliyang. Jarak dari pusat kota Sumenep: 35 km (estimasi 60 menit via Jalan darat, lanjut kapal). Penyeberangan laut: Kapal dari Dungkek.",
+      "price": 25000,
+      "durationMin": 45,
+      "capacityPerSlot": 10,
+      "minParticipants": 1,
+      "badge": "Geowisata",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 345,
+      "images": [
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Penerangan Headlamp",
+        "Pemandu Arkeologi Lokal",
+        "Buku Mini Sejarah Gua"
+      ],
+      "safety": [
+        "Dilarang mencoret-coret dinding gua"
+      ]
+    }
+  },
+  {
+    "no": 20,
+    "partner": {
+      "name": "Museum Fosil Bahari Giliyang",
+      "ownerName": "Mahfud",
+      "email": "mitra.fosilpaus@pantaigo.id",
+      "phone": "081234567020",
+      "password": "password123",
+      "location": "Kec. Dungkek, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Fosil Ikan Paus (Giliyang) di Kec. Dungkek, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "museum-fosil-bahari-giliyang"
+    },
+    "destination": {
+      "slug": "wisata-fosil-ikan-paus-giliyang",
+      "name": "Fosil Ikan Paus (Giliyang)",
+      "city": "Sumenep (Dungkek)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Fosil ikan paus yang bisa dilihat di Pulau Giliyang. (Tips: Koordinat = titik pulau (tidak spesifik))",
+      "image": "https://images.unsplash.com/photo-1544551763-77ef2d0cf96c?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 290,
+      "lat": -6.983,
+      "lng": 114.183,
+      "jarakKm": "35",
+      "estimasiMenit": "60",
+      "modaAkses": "Jalan darat, lanjut kapal",
+      "penyeberangan": "Kapal dari Dungkek"
+    },
+    "activity": {
+      "slug": "act-20-tiket-edukasi-dan-rangka-fosil-ikan-paus-raksasa-giliyang",
+      "name": "Tiket Edukasi & Rangka Fosil Ikan Paus Raksasa Giliyang",
+      "category": "TOUR",
+      "description": "Fosil ikan paus yang bisa dilihat di Pulau Giliyang. Jarak dari pusat kota Sumenep: 35 km (estimasi 60 menit via Jalan darat, lanjut kapal). Penyeberangan laut: Kapal dari Dungkek.",
+      "price": 15000,
+      "durationMin": 45,
+      "capacityPerSlot": 20,
+      "minParticipants": 1,
+      "badge": "Edukasi Bahari",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 360,
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-77ef2d0cf96c?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Akses Melihat Rangka Paus Asli Puluhan Meter",
+        "Penjelasan Edukasi Biologi Laut",
+        "Foto Bersama"
+      ],
+      "safety": [
+        "Dilarang menduduki atau memegang rangka tulang yang rapuh"
+      ]
+    }
+  },
+  {
+    "no": 21,
+    "partner": {
+      "name": "Gili Labak Marine Adventure",
+      "ownerName": "Kholilurrahman",
+      "email": "mitra.gililabak@pantaigo.id",
+      "phone": "081234567021",
+      "password": "password123",
+      "location": "Kec. Talango, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pulau Gili Labak di Kec. Talango, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "gili-labak-marine-adventure"
+    },
+    "destination": {
+      "slug": "wisata-pulau-gili-labak",
+      "name": "Pulau Gili Labak",
+      "city": "Sumenep (Talango)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Pasir putih halus, air jernih, snorkeling dan diving; sering dibandingkan dengan Bunaken oleh pemda. Sunset cantik. (Tips: Tidak ada transportasi reguler; sewa kapal atau open trip)",
+      "image": "https://images.unsplash.com/photo-1544551763-77ef2d0cf96c?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 302,
+      "lat": -7.21,
+      "lng": 114.03,
+      "jarakKm": "15",
+      "estimasiMenit": "35",
+      "modaAkses": "Jalan darat ke Pelabuhan Kombang, lanjut kapal sewa/open trip",
+      "penyeberangan": "Kapal sewa (+/-1-1,5 jam, estimasi)"
+    },
+    "activity": {
+      "slug": "act-21-paket-snorkeling-terumbu-karang-dan-nemo-pulau-gili-labak",
+      "name": "Paket Snorkeling Terumbu Karang & Nemo Pulau Gili Labak",
+      "category": "SNORKELING",
+      "description": "Pasir putih halus, air jernih, snorkeling dan diving; sering dibandingkan dengan Bunaken oleh pemda. Sunset cantik. Jarak dari pusat kota Sumenep: 15 km (estimasi 35 menit via Jalan darat ke Pelabuhan Kombang, lanjut kapal sewa/open trip). Penyeberangan laut: Kapal sewa (+/-1-1,5 jam, estimasi).",
+      "price": 120000,
+      "durationMin": 120,
+      "capacityPerSlot": 12,
+      "minParticipants": 1,
+      "badge": "Bunaken-nya Madura",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 375,
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-77ef2d0cf96c?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Set Lengkap Alat Snorkeling & Fin",
+        "Life Jacket Pelampung",
+        "Pemandu Bawah Air",
+        "Dokumentasi GoPro Underwater"
+      ],
+      "safety": [
+        "Wajib mengenakan pelampung",
+        "Ikuti instruksi pemandu demi kelestarian terumbu karang"
+      ]
+    }
+  },
+  {
+    "no": 22,
+    "partner": {
+      "name": "Kangean Island Explorer",
+      "ownerName": "Rizal Fahmi",
+      "email": "mitra.kangean@pantaigo.id",
+      "phone": "081234567022",
+      "password": "password123",
+      "location": "Kec. Arjasa, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pulau Kangean (Arjasa) di Kec. Arjasa, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "kangean-island-explorer"
+    },
+    "destination": {
+      "slug": "wisata-pulau-kangean-arjasa",
+      "name": "Pulau Kangean (Arjasa)",
+      "city": "Sumenep (Arjasa)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Gugusan Kepulauan Kangean, potensi wisata bahari dan pantai yang masih alami. (Tips: Perjalanan jauh; siapkan waktu menginap)",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 314,
+      "lat": -6.992,
+      "lng": 115.36,
+      "jarakKm": "11",
+      "estimasiMenit": "25",
+      "modaAkses": "Jalan darat ke Kalianget, lanjut kapal/feri",
+      "penyeberangan": "Feri/kapal +/-8-12 jam (estimasi; cek jadwal)"
+    },
+    "activity": {
+      "slug": "act-22-paket-tur-eksplorasi-kepulauan-tropis-pulau-kangean",
+      "name": "Paket Tur Eksplorasi Kepulauan Tropis Pulau Kangean",
+      "category": "BOAT",
+      "description": "Gugusan Kepulauan Kangean, potensi wisata bahari dan pantai yang masih alami. Jarak dari pusat kota Sumenep: 11 km (estimasi 25 menit via Jalan darat ke Kalianget, lanjut kapal/feri). Penyeberangan laut: Feri/kapal +/-8-12 jam (estimasi; cek jadwal).",
+      "price": 150000,
+      "durationMin": 240,
+      "capacityPerSlot": 15,
+      "minParticipants": 1,
+      "badge": "Kepulauan Terluar",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 390,
+      "images": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Perahu Jelajah Antar Teluk Kangean",
+        "Pemandu Putra Daerah",
+        "Kelapa Muda & Snack Khas"
+      ],
+      "safety": [
+        "Wajib membawa jaket penahan angin laut",
+        "Perjalanan mengikuti jadwal kapal resmi"
+      ]
+    }
+  },
+  {
+    "no": 23,
+    "partner": {
+      "name": "Sapeken Marine Eco-Tour",
+      "ownerName": "Faris Alatas",
+      "email": "mitra.sapeken@pantaigo.id",
+      "phone": "081234567023",
+      "password": "password123",
+      "location": "Kec. Sapeken, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pulau Sapeken (Pantai Saur) di Kec. Sapeken, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "sapeken-marine-eco-tour"
+    },
+    "destination": {
+      "slug": "wisata-pulau-sapeken-pantai-saur",
+      "name": "Pulau Sapeken (Pantai Saur)",
+      "city": "Sumenep (Sapeken)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Hampir seluruh area dikelilingi terumbu karang; ada Pantai Saur dan taman laut alami. (Tips: Sangat jauh; cocok petualang bahari)",
+      "image": "https://images.unsplash.com/photo-1544551763-77ef2d0cf96c?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 326,
+      "lat": -7.03,
+      "lng": 115.76,
+      "jarakKm": "11",
+      "estimasiMenit": "25",
+      "modaAkses": "Jalan darat ke Kalianget, lanjut kapal/feri",
+      "penyeberangan": "Kapal >12 jam (estimasi; cek jadwal)"
+    },
+    "activity": {
+      "slug": "act-23-snorkeling-surga-bawah-laut-virgin-pantai-saur-sapeken",
+      "name": "Snorkeling Surga Bawah Laut Virgin Pantai Saur Sapeken",
+      "category": "SNORKELING",
+      "description": "Hampir seluruh area dikelilingi terumbu karang; ada Pantai Saur dan taman laut alami. Jarak dari pusat kota Sumenep: 11 km (estimasi 25 menit via Jalan darat ke Kalianget, lanjut kapal/feri). Penyeberangan laut: Kapal >12 jam (estimasi; cek jadwal).",
+      "price": 175000,
+      "durationMin": 180,
+      "capacityPerSlot": 8,
+      "minParticipants": 1,
+      "badge": "Taman Laut Virgin",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 405,
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-77ef2d0cf96c?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Sewa Perahu Tradisional Menuju Pantai Saur",
+        "Alat Snorkeling Lengkap",
+        "Makan Siang Ikan Bakar"
+      ],
+      "safety": [
+        "Wajib menggunakan pelampung saat di laut lepas"
+      ]
+    }
+  },
+  {
+    "no": 24,
+    "partner": {
+      "name": "Masalembu Deep Sea Diving",
+      "ownerName": "Kapten Baharuddin",
+      "email": "mitra.masalembu@pantaigo.id",
+      "phone": "081234567024",
+      "password": "password123",
+      "location": "Kec. Masalembu, Sumenep, Madura",
+      "description": "Operator dan pengelola resmi wahana Pulau Masalembu di Kec. Masalembu, Sumenep, Madura.",
+      "logoColor": "#FF8A3D",
+      "slug": "masalembu-deep-sea-diving"
+    },
+    "destination": {
+      "slug": "wisata-pulau-masalembu",
+      "name": "Pulau Masalembu",
+      "city": "Sumenep (Masalembu)",
+      "province": "Jawa Timur",
+      "island": "Madura",
+      "description": "Pulau terluar dengan taman laut alami, diminati penyelam dan pecinta olahraga bahari. (Tips: Sangat jauh; cek cuaca & jadwal kapal)",
+      "image": "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?q=80&w=1200&auto=format&fit=crop",
+      "rating": 4.9,
+      "reviewCount": 338,
+      "lat": -5.58,
+      "lng": 114.44,
+      "jarakKm": "11",
+      "estimasiMenit": "25",
+      "modaAkses": "Jalan darat ke Kalianget, lanjut kapal",
+      "penyeberangan": "Kapal +/-12 jam atau lebih (estimasi; cek jadwal)"
+    },
+    "activity": {
+      "slug": "act-24-ekspedisi-menyelam-dan-taman-laut-alami-pulau-masalembu",
+      "name": "Ekspedisi Menyelam & Taman Laut Alami Pulau Masalembu",
+      "category": "DIVING",
+      "description": "Pulau terluar dengan taman laut alami, diminati penyelam dan pecinta olahraga bahari. Jarak dari pusat kota Sumenep: 11 km (estimasi 25 menit via Jalan darat ke Kalianget, lanjut kapal). Penyeberangan laut: Kapal +/-12 jam atau lebih (estimasi; cek jadwal).",
+      "price": 200000,
+      "durationMin": 240,
+      "capacityPerSlot": 6,
+      "minParticipants": 1,
+      "badge": "Diving Eksotis",
+      "isFeatured": true,
+      "rating": 4.9,
+      "reviewCount": 420,
+      "images": [
+        "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1544551763-77ef2d0cf96c?q=80&w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop"
+      ],
+      "includes": [
+        "Perahu Khusus Selam & Divemaster Berlisensi",
+        "Tabung Scuba & Pemberat",
+        "Makan Siang Nelayan Lokal"
+      ],
+      "safety": [
+        "Wajib memiliki lisensi selam minimal Open Water Diver",
+        "Patuhi tabel dekompresi"
+      ]
+    }
+  }
+]

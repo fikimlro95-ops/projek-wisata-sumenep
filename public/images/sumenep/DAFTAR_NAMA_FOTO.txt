@@ -1,0 +1,36 @@
+================================================================================
+PANDUAN PENAMAAN FILE FOTO WAHANA & WISATA SUMENEP (PANTAIGO)
+================================================================================
+Anda cukup memasukkan file foto (format .jpg, .jpeg, atau .png) ke dalam folder ini:
+c:\Users\hp\Desktop\Osintgram-master\pantaigo-laravel\public\images\sumenep\
+
+Penamaan file sangat mudah! Gunakan awalan nomor 01 sampai 24:
+(Bisa 1 foto utama atau sampai 3-4 foto per tempat, beri akhiran _1, _2, _3)
+
+01. Keraton Sumenep & Museum Keraton     -> 01-keraton_1.jpg, 01-keraton_2.jpg
+02. Taman Sare (Tamansari)               -> 02-tamansare_1.jpg
+03. Masjid Jami' Sumenep                 -> 03-masjidjami_1.jpg
+04. Alun-alun Sumenep                    -> 04-alunalun_1.jpg
+05. Asta Tinggi (Makam Raja)             -> 05-astatinggi_1.jpg
+06. Kota Tua Kalianget & Pabrik Garam    -> 06-kalianget_1.jpg
+07. Taman Lososa                         -> 07-lososa_1.jpg
+08. Desa Wisata Keris Aeng Tong-tong     -> 08-aengtongtong_1.jpg
+09. Pantai Slopeng (Bukit Pasir)         -> 09-slopeng_1.jpg
+10. Pantai Lombang (Cemara Udang)        -> 10-lombang_1.jpg
+11. Kampung Pasir Lombang                -> 11-kampungpasir_1.jpg
+12. Tebing Kapur Bukit Panjalin          -> 12-bukitpanjalin_1.jpg
+13. Bukit Tinggi Daramsita               -> 13-daramsita_1.jpg
+14. Pantai Sembilan (Gili Genting)       -> 14-pantaisembilan_1.jpg
+15. Pulau Giliyang (Wisata Oksigen)      -> 15-giliyang_1.jpg
+16. Pantai Ropet Giliyang                -> 16-pantairopet_1.jpg
+17. Pantai Batu Cangge Giliyang          -> 17-batucangge_1.jpg
+18. Gua Air Giliyang                     -> 18-guaair_1.jpg
+19. Gua Sarepa Giliyang                  -> 19-guasarepa_1.jpg
+20. Fosil Ikan Paus Giliyang             -> 20-fosilpaus_1.jpg
+21. Pulau Gili Labak                     -> 21-gililabak_1.jpg
+22. Pulau Kangean                        -> 22-kangean_1.jpg
+23. Pantai Saur Sapeken                  -> 23-sapeken_1.jpg
+24. Pulau Masalembu                      -> 24-masalembu_1.jpg
+
+Setelah Anda menyalin foto ke folder ini, beri tahu Antigravity dan foto akan langsung otomatis dihubungkan ke sistem!
+================================================================================
