@@ -1,59 +1,82 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# PantaiGo — Marketplace & E-Ticketing Wisata Bahari Sumenep
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Platform web **Marketplace & E-Ticketing Wisata Bahari Kabupaten Sumenep, Madura** berbasis **Laravel 12 + Inertia.js + React 18 + TypeScript + Tailwind CSS v4**.  
+Proyek ini dikembangkan untuk mata kuliah **Technopreneurship**, Program Studi Teknik Informatika, **Universitas Islam Madura**.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Fitur Utama
+- **Multi-Role Authentication & RBAC:** Pemisahan hak akses ketat untuk **Wisatawan (`CUSTOMER`)**, **Mitra Pengelola (`PARTNER`)**, dan **Superadmin (`ADMIN`)**.
+- **Katalog Destinasi & Wahana Bahari Sumenep:** Informasi pantai/pulau (Pantai Lombang, Slopeng, Pantai Sembilan, Pulau Giliyang, Pulau Gili Labak, Kangean, dll), harga transparan, kuota slot, dan peta koordinat.
+- **API Cuaca Maritim Real-Time (`/api/weather`):** Integrasi **Open-Meteo Forecast & Marine API** (suhu, kecepatan angin, tinggi gelombang ombak) dengan *caching* 20 menit dan *fallback* otomatis saat offline.
+- **Booking Engine & Split Komisi Otomatis:** Perhitungan tagihan di sisi server (`Subtotal Tiket + Asuransi Bahari Rp 5.000/pax + Biaya Layanan Rp 3.000`), serta pembagian **88% Hak Bersih Mitra** dan **12% Komisi Platform**.
+- **Pembayaran Midtrans Snap & Webhook SHA-512:** Mendukung QRIS, Virtual Account Bank, dan GoPay (Sandbox), dilengkapi verifikasi keamanan *signature* SHA-512 pada `/api/midtrans/webhook`.
+- **E-Tiket QR & Kamera Scanner Anti-Duplikat:** Penerbitan tiket QR unik (`ACTIVE`) otomatis setelah lunas, serta verifikasi di pintu masuk (`/partner/scanner/process`) yang langsung menandai `USED` agar tidak dapat dipakai dua kali.
+- **Dashboard Analitik (BI):** Monitoring GTV, komisi 12%, omzet 88%, saldo siap tarik mitra, tren transaksi, dan ulasan wisatawan.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Tech Stack
+- **Backend:** Laravel 12 (PHP 8.2+), Eloquent ORM, Midtrans Snap API, Open-Meteo Marine API, DomPDF, Simple QRCode.
+- **Frontend:** React 18, TypeScript, Inertia.js v2, Tailwind CSS v4, Radix UI, Lucide React, Recharts, jsQR, Vite.
+- **Database:** MariaDB / MySQL (14 tabel relasional 3NF ber-Primary Key UUIDv4), SQLite (in-memory untuk PHPUnit).
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## Struktur Folder Utama
+```text
+pantaigo-laravel/
+├── app/
+│   ├── Http/Controllers/   # Logika bisnis (Booking, Payment, Partner, Admin, Explore)
+│   ├── Http/Middleware/    # Proteksi role (EnsureUserHasRole) & Inertia shared props
+│   ├── Models/             # 14 Model Eloquent ORM (UUIDv4)
+│   └── Services/           # Integrasi pihak ketiga (MidtransService.php)
+├── bootstrap/app.php       # Konfigurasi middleware role & pengecualian CSRF webhook
+├── config/services.php     # Konfigurasi kunci API dari .env
+├── database/
+│   ├── migrations/         # Skema 14 tabel MySQL 3NF
+│   └── seeders/            # Pengisi data awal destinasi & akun demo
+├── resources/js/
+│   ├── Pages/              # Halaman React Inertia (Welcome, Explore, Booking, Payment, Partner, Admin)
+│   └── Components/         # Komponen UI reusable (WeatherWidget, Navbar, Footer, dll)
+└── routes/web.php          # Routing aplikasi, middleware role, & endpoint /api/weather
+```
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## Cara Menjalankan di Lokal
+1. **Clone repositori & install dependensi:**
+   ```bash
+   git clone https://github.com/fikimlro95-ops/projek-wisata-sumenep.git
+   cd projek-wisata-sumenep
+   composer install
+   npm install
+   ```
+2. **Konfigurasi environment (`.env`):**
+   ```bash
+   cp .env.example .env
+   php artisan key:generate
+   ```
+   Sesuaikan koneksi MySQL (`DB_DATABASE=pantaigo`) dan isi `MIDTRANS_SERVER_KEY` serta `MIDTRANS_CLIENT_KEY` Sandbox di file `.env` *(file `.env` di-ignore oleh Git demi keamanan kredensial)*.
+3. **Migrasi & Seeding Database:**
+   ```bash
+   php artisan migrate --seed
+   ```
+4. **Build Frontend & Jalankan Server:**
+   ```bash
+   npm run build
+   php artisan serve
+   ```
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+---
 
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## Tim Pengembang
+| No | Nama | NIM | Peran |
+| :-: | :--- | :--- | :--- |
+| 1 | Khalif Rahmad Ramadhan | 20241220111 | Product Owner / Business Analyst |
+| 2 | Moh Rofiqi Azzahrah | 20241220076 | Data Engineer / BI Specialist |
+| 3 | Moh Septianto H.A | 20241220023 | Data Scientist / SPK Analyst |
+| 4 | Moh Rofiki | 20241220117 | Fullstack Developer, Backend & API |
+| 5 | Umar Faruk | 20241220102 | Fullstack Developer, Frontend & UI/UX |
+| 6 | Moh. Sholahuddin Al-Imami | 20241220014 | Data Engineer & ETL Pipeline |
+| 7 | Habil Akbar | 20241220068 | Business Analyst & System QA |

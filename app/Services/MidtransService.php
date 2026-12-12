@@ -50,16 +50,25 @@ class MidtransService
      */
     public function createSnapToken(Booking $booking): array
     {
-        // Check if existing valid snap token is cached on Payment (do not reuse SIM- tokens if live key configured)
+        // Check if existing valid snap token is cached on Payment
+        // Ignore local placeholder references ('PAY-...') and do not reuse 'SIM-' tokens when live key is configured
         $existingPayment = Payment::where('bookingId', $booking->id)->first();
         if ($existingPayment && !empty($existingPayment->reference) && $existingPayment->status === 'PENDING') {
-            if (!$this->isLiveConfigured() || !str_starts_with($existingPayment->reference, 'SIM-')) {
+            $ref = (string) $existingPayment->reference;
+            $isPlaceholder = str_starts_with($ref, 'PAY-');
+            $isSimToken = str_starts_with($ref, 'SIM-');
+            $isValidCachedToken = !$isPlaceholder && (
+                ($this->isLiveConfigured() && !$isSimToken && $existingPayment->method === 'midtrans_snap')
+                || (!$this->isLiveConfigured() && $isSimToken)
+            );
+
+            if ($isValidCachedToken) {
                 // Check if not expired
                 if (!$existingPayment->expiresAt || Carbon::parse($existingPayment->expiresAt)->isFuture()) {
                     return [
                         'success' => true,
-                        'token' => $existingPayment->reference,
-                        'is_simulated' => str_starts_with($existingPayment->reference, 'SIM-'),
+                        'token' => $ref,
+                        'is_simulated' => $isSimToken,
                     ];
                 }
             }
