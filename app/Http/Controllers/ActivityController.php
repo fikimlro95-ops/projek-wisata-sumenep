@@ -7,10 +7,11 @@ use Inertia\Inertia;
 use App\Models\Activity;
 use App\Models\Review;
 use App\Models\Schedule;
+use Illuminate\Support\Facades\DB;
 
 class ActivityController extends Controller
 {
-    public function show($slug)
+    public function show(Request $request, $slug)
     {
         $activity = Activity::with(['destination', 'partner'])->where('slug', $slug)->firstOrFail();
         
@@ -35,11 +36,49 @@ class ActivityController extends Controller
                              
         $reviews = Review::with('user')->where('activityId', $activity->id)->get();
 
+        $favorited = false;
+        if ($request->user()) {
+            $favorited = DB::table('favorites')
+                ->where('userId', $request->user()->id)
+                ->where('activityId', $activity->id)
+                ->exists();
+        }
+
         return Inertia::render('activity/page', [
             'activity' => $activity,
             'schedules' => $schedules,
             'reviews' => $reviews,
-            'weather' => ['temp' => 28, 'condition' => 'Cerah Berawan', 'tide' => 'Surut - 0.5m', 'wind' => '12km/h', 'icon' => 'sun-wind'], // Mock weather
+            'favorited' => $favorited,
+            'weather' => ['temp' => 28, 'condition' => 'Cerah Berawan', 'tide' => 'Surut - 0.5m', 'wind' => '12km/h', 'icon' => 'sun-wind'],
         ]);
+    }
+
+    public function toggleFavorite(Request $request, $id)
+    {
+        $activity = Activity::findOrFail($id);
+        $userId = $request->user()->id;
+
+        $exists = DB::table('favorites')
+            ->where('userId', $userId)
+            ->where('activityId', $activity->id)
+            ->exists();
+
+        if ($exists) {
+            DB::table('favorites')
+                ->where('userId', $userId)
+                ->where('activityId', $activity->id)
+                ->delete();
+            $favorited = false;
+        } else {
+            DB::table('favorites')->insert([
+                'userId' => $userId,
+                'activityId' => $activity->id,
+                'created_at' => now(),
+                'updated_at' => now(),
+            ]);
+            $favorited = true;
+        }
+
+        return response()->json(['favorited' => $favorited]);
     }
 }

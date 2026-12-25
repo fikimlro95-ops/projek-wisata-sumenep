@@ -132,7 +132,7 @@ export function PartnerActivitiesManager({ activities, destinations }: {
                   <Label htmlFor="pa-desc">Deskripsi</Label>
                   <Textarea id="pa-desc" value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })} rows={3} required minLength={20} />
                 </div>
-                <div className="grid grid-cols-3 gap-3">
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
                   <div>
                     <Label htmlFor="pa-price">Harga (Rp)</Label>
                     <Input id="pa-price" type="number" min={10000} value={form.price} onChange={(e) => setForm({ ...form, price: Number(e.target.value) })} required />

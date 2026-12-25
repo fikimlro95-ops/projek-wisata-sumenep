@@ -43,6 +43,7 @@ Route::middleware('auth')->group(function () {
     Route::post('/profile/avatar', [ProfileController::class, 'updateAvatar'])->name('profile.avatar');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
     Route::post('/api/reviews', [\App\Http\Controllers\ReviewController::class, 'store'])->name('reviews.store');
+    Route::post('/api/favorites/{id}/toggle', [\App\Http\Controllers\ActivityController::class, 'toggleFavorite'])->name('favorites.toggle');
 });
 
 // ==== Customer Routes ====
@@ -51,6 +52,8 @@ Route::middleware(['auth', 'role:CUSTOMER', 'verified'])->group(function () {
     Route::get('/dashboard/bookings', [DashboardController::class, 'bookings'])->name('dashboard.bookings');
     Route::get('/dashboard/history', [DashboardController::class, 'history'])->name('dashboard.history');
     Route::get('/dashboard/reviews', [DashboardController::class, 'reviews'])->name('dashboard.reviews');
+    Route::get('/dashboard/refunds', [DashboardController::class, 'refunds'])->name('dashboard.refunds');
+    Route::post('/api/refunds', [DashboardController::class, 'storeRefund'])->name('refunds.store');
     
     // Booking & Payment Flow
     Route::get('/booking', [\App\Http\Controllers\BookingController::class, 'create'])->name('booking.create');
@@ -207,16 +210,30 @@ Route::middleware(['auth', 'role:ADMIN'])->prefix('admin')->group(function () {
     Route::get('/partners', [\App\Http\Controllers\AdminController::class, 'partners'])->name('admin.partners');
     Route::put('/partners/{id}/verify', [\App\Http\Controllers\AdminController::class, 'verifyPartner'])->name('admin.partners.verify');
     
-    // Coming soon routes
-    Route::get('/destinations', [\App\Http\Controllers\AdminController::class, 'comingSoon'])->name('admin.destinations');
+    // Destinations CRUD
+    Route::get('/destinations', [\App\Http\Controllers\AdminController::class, 'destinations'])->name('admin.destinations');
+    Route::post('/destinations', [\App\Http\Controllers\AdminController::class, 'storeDestination'])->name('admin.destinations.store');
+    Route::put('/destinations/{id}', [\App\Http\Controllers\AdminController::class, 'updateDestination'])->name('admin.destinations.update');
+    Route::delete('/destinations/{id}', [\App\Http\Controllers\AdminController::class, 'destroyDestination'])->name('admin.destinations.destroy');
+
     Route::get('/activities', [\App\Http\Controllers\AdminController::class, 'activities'])->name('admin.activities');
     Route::get('/payments', [\App\Http\Controllers\AdminController::class, 'payments'])->name('admin.payments');
     Route::post('/payments/{id}/confirm', [\App\Http\Controllers\AdminController::class, 'confirmPaymentManual'])->name('admin.payments.confirm');
     Route::post('/payments/{id}/cancel', [\App\Http\Controllers\AdminController::class, 'cancelPayment'])->name('admin.payments.cancel');
-    Route::get('/refunds', [\App\Http\Controllers\AdminController::class, 'comingSoon'])->name('admin.refunds');
-    Route::get('/reviews', [\App\Http\Controllers\AdminController::class, 'comingSoon'])->name('admin.reviews');
-    Route::get('/analytics', [\App\Http\Controllers\AdminController::class, 'comingSoon'])->name('admin.analytics.page');
-    Route::get('/settings', [\App\Http\Controllers\AdminController::class, 'comingSoon'])->name('admin.settings');
+
+    // Refunds
+    Route::get('/refunds', [\App\Http\Controllers\AdminController::class, 'refunds'])->name('admin.refunds');
+    Route::post('/refunds/{id}/approve', [\App\Http\Controllers\AdminController::class, 'approveRefund'])->name('admin.refunds.approve');
+    Route::post('/refunds/{id}/reject', [\App\Http\Controllers\AdminController::class, 'rejectRefund'])->name('admin.refunds.reject');
+
+    // Reviews moderation
+    Route::get('/reviews', [\App\Http\Controllers\AdminController::class, 'reviews'])->name('admin.reviews');
+    Route::delete('/reviews/{id}', [\App\Http\Controllers\AdminController::class, 'destroyReview'])->name('admin.reviews.destroy');
+
+    // Analytics & Settings
+    Route::get('/analytics', [\App\Http\Controllers\AdminController::class, 'analyticsPage'])->name('admin.analytics.page');
+    Route::get('/settings', [\App\Http\Controllers\AdminController::class, 'settings'])->name('admin.settings');
+    Route::post('/settings', [\App\Http\Controllers\AdminController::class, 'updateSettings'])->name('admin.settings.update');
 });
 
 Route::middleware(['auth', 'role:ADMIN'])->prefix('api/admin')->group(function () {

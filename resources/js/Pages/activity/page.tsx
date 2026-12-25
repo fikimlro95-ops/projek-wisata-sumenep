@@ -1,6 +1,8 @@
 import { useState } from "react";
-import { Head } from "@inertiajs/react";
-import { Clock, MapPin, Users, CheckCircle2, ShieldAlert, Star, BadgeCheck, ExternalLink, Navigation, Compass, Camera, Maximize2 } from "lucide-react";
+import { Head, router } from "@inertiajs/react";
+import axios from "axios";
+import { toast } from "sonner";
+import { Clock, MapPin, Users, CheckCircle2, ShieldAlert, Star, BadgeCheck, ExternalLink, Navigation, Compass, Camera, Maximize2, Heart } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { SlotPicker, type SlotRow } from "@/components/activity/SlotPicker";
@@ -9,9 +11,29 @@ import { Badge, StarRating } from "@/components/ui/primitives";
 import { formatIDR, formatDateID, CATEGORY_LABELS, timeAgo } from "@/lib/utils";
 import { ImageLightbox } from "@/components/activity/ImageLightbox";
 
-export default function ActivityDetailPage({ activity, schedules, reviews, weather, auth }: any) {
+export default function ActivityDetailPage({ activity, schedules, reviews, weather, auth, favorited: initialFavorited = false }: any) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedPhotoIndex, setSelectedPhotoIndex] = useState(0);
+  const [favorited, setFavorited] = useState(Boolean(initialFavorited));
+  const [favLoading, setFavLoading] = useState(false);
+
+  const toggleFavorite = async () => {
+    if (!auth?.user) {
+      toast.info("Silakan login terlebih dahulu untuk menyimpan wahana favorit.");
+      router.visit("/login");
+      return;
+    }
+    setFavLoading(true);
+    try {
+      const res = await axios.post(`/api/favorites/${activity.id}/toggle`);
+      setFavorited(Boolean(res.data.favorited));
+      toast.success(res.data.favorited ? "Ditambahkan ke daftar favorit!" : "Dihapus dari daftar favorit.");
+    } catch {
+      toast.error("Gagal memperbarui status favorit.");
+    } finally {
+      setFavLoading(false);
+    }
+  };
 
   const openLightbox = (index: number) => {
     setSelectedPhotoIndex(index);
@@ -21,11 +43,10 @@ export default function ActivityDetailPage({ activity, schedules, reviews, weath
   const today = new Date().toISOString().slice(0, 10);
   const scheduleRows: SlotRow[] = schedules
     .map((s: any) => ({ date: s.date, time: s.time, status: s.status, remaining: s.capacity - s.booked }));
-  const gallery: string[] = Array.isArray(activity.images) && activity.images.length > 0 
-    ? activity.images 
+  const gallery: string[] = Array.isArray(activity.images) && activity.images.length > 0
+    ? activity.images
     : ['https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop'];
   const user = auth?.user;
-  const favorited = false; // TODO: handle favorited from props
 
   return (
     <>
@@ -47,7 +68,7 @@ export default function ActivityDetailPage({ activity, schedules, reviews, weath
 
         <div className="container-x mt-4 grid gap-3 sm:grid-cols-4 sm:grid-rows-2">
           {/* Foto Utama (Hero) */}
-          <div 
+          <div
             onClick={() => openLightbox(0)}
             className="group relative aspect-[4/3] overflow-hidden rounded-3xl sm:col-span-2 sm:row-span-2 sm:aspect-auto cursor-pointer shadow-sm"
             role="button"
@@ -71,7 +92,7 @@ export default function ActivityDetailPage({ activity, schedules, reviews, weath
 
           {/* Thumbnail Foto 2 & 3 */}
           {gallery.slice(1, 3).map((img: string, i: number) => (
-            <div 
+            <div
               key={i}
               onClick={() => openLightbox(i + 1)}
               className="group relative aspect-[4/3] overflow-hidden rounded-2xl max-sm:hidden cursor-pointer shadow-sm"
@@ -89,7 +110,7 @@ export default function ActivityDetailPage({ activity, schedules, reviews, weath
           ))}
 
           {/* Kartu Foto Ke-4 / Sisa Foto */}
-          <div 
+          <div
             onClick={() => openLightbox(gallery.length > 3 ? 3 : 0)}
             className="group relative aspect-[4/3] overflow-hidden rounded-2xl bg-dark max-sm:hidden cursor-pointer shadow-sm"
             role="button"
@@ -106,15 +127,27 @@ export default function ActivityDetailPage({ activity, schedules, reviews, weath
         </div>
 
         <div className="container-x mt-8 grid gap-10 lg:grid-cols-[1fr_400px]">
-          <div>
+          <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
               <Badge variant="info">{CATEGORY_LABELS[activity.category as keyof typeof CATEGORY_LABELS]}</Badge>
               {activity.badge && <Badge variant="orange">{activity.badge}</Badge>}
               {activity.partner.status === "VERIFIED" && (
                 <Badge variant="success"><BadgeCheck size={12} /> Operator terverifikasi</Badge>
               )}
+              <button
+                type="button"
+                onClick={toggleFavorite}
+                disabled={favLoading}
+                className={`sm:ml-auto inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-bold transition ${favorited
+                    ? "border-rose-500/30 bg-rose-500/10 text-rose-600"
+                    : "border-border bg-card text-muted-foreground hover:border-rose-300 hover:text-rose-500"
+                  }`}
+              >
+                <Heart size={14} className={favorited ? "fill-rose-500 text-rose-500" : ""} />
+                {favorited ? "Tersimpan di Favorit" : "Simpan Favorit"}
+              </button>
             </div>
-            <h1 className="mt-3 font-display text-3xl font-extrabold sm:text-4xl">{activity.name}</h1>
+            <h1 className="mt-3 font-display text-2xl font-extrabold sm:text-4xl">{activity.name}</h1>
             <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground">
               <span className="flex items-center gap-1.5">
                 <Star size={15} className="fill-highlight text-highlight" />

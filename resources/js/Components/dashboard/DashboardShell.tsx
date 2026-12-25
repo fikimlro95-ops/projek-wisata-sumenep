@@ -130,7 +130,7 @@ export function DashboardShell({ items, user, badge, title, children }: {
         )}
       </AnimatePresence>
 
-      <div className="lg:pl-64">
+      <div className="min-w-0 overflow-x-hidden lg:pl-64">
         <main className="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:px-6 lg:px-8 lg:pt-8">{children}</main>
       </div>
     </div>
@@ -140,7 +140,7 @@ export function DashboardShell({ items, user, badge, title, children }: {
 export function DashHeader({ title, subtitle, action }: { title: string; subtitle?: string; action?: React.ReactNode }) {
   return (
     <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-      <div>
+      <div className="min-w-0 flex-1">
         <h1 className="font-display text-2xl font-extrabold sm:text-3xl">{title}</h1>
         {subtitle && <p className="mt-1 text-sm text-muted-foreground">{subtitle}</p>}
       </div>

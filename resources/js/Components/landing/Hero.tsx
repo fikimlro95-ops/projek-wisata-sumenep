@@ -116,7 +116,7 @@ export function Hero({ destinations, categories }: {
       <FloatingElements />
       <WavesBackground />
 
-      <motion.div style={reduced ? undefined : { y: contentY, opacity: contentOpacity }} className="container-x relative z-10 flex flex-1 flex-col justify-center pb-40 pt-32">
+      <motion.div style={reduced ? undefined : { y: contentY, opacity: contentOpacity }} className="container-x relative z-10 flex flex-1 flex-col justify-center pb-20 pt-24 sm:pb-36 sm:pt-32">
         <div className="max-w-3xl">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -132,7 +132,7 @@ export function Hero({ destinations, categories }: {
             initial={{ opacity: 0, y: 32 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: EASE, delay: 0.28 }}
-            className="font-display text-5xl font-extrabold leading-[1.04] tracking-tight text-white text-balance sm:text-6xl lg:text-7xl"
+            className="font-display text-3xl font-extrabold leading-[1.08] tracking-tight text-white text-balance sm:text-5xl md:text-6xl lg:text-7xl"
           >
             Eksplor Pantai.
             <br />

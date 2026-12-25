@@ -1,5 +1,5 @@
 import { Head, Link, usePage } from "@inertiajs/react";
-import { CalendarCheck, Map, Compass, Star, Ticket, ArrowRight, QrCode, LayoutDashboard, History, Settings } from "lucide-react";
+import { CalendarCheck, Map, Compass, Star, Ticket, ArrowRight, QrCode, LayoutDashboard, History, Settings, LifeBuoy } from "lucide-react";
 import { DashboardShell, DashHeader, type NavItem } from "@/components/dashboard/DashboardShell";
 import { StatCard, Card, Badge, ButtonLink, EmptyState } from "@/components/ui/primitives";
 import { StatusBadge } from "@/components/dashboard/StatusBadge";
@@ -11,6 +11,7 @@ const customerNav: NavItem[] = [
   { href: "/dashboard/bookings", label: "E-Ticket", icon: <Ticket size={20} /> },
   { href: "/dashboard/history", label: "Riwayat", icon: <History size={20} /> },
   { href: "/dashboard/reviews", label: "Ulasan Saya", icon: <Star size={20} /> },
+  { href: "/dashboard/refunds", label: "Refund", icon: <LifeBuoy size={20} /> },
   { href: "/profile", label: "Pengaturan", icon: <Settings size={20} /> },
 ];
 
@@ -56,7 +57,7 @@ export default function Dashboard({ bookings = [], favCount = 0, recommendations
                 </div>
                 <span className="absolute right-3 top-3"><StatusBadge status={next.status} /></span>
               </div>
-              <div className="flex items-center gap-4 p-5">
+              <div className="flex flex-col items-start gap-4 p-5 sm:flex-row sm:items-center">
                 <div className="rounded-2xl gradient-ocean-soft p-2.5">
                   <QRCodeImage payload={next.ticket?.qrPayload ?? `PANTAIGO:${next.code}`} size={92} />
                 </div>

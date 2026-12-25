@@ -338,7 +338,7 @@ export default function Welcome({ destinations = [], activities = [], reviews = 
                     </ButtonLink>
                   </div>
                 </div>
-                <div className="grid grid-cols-2 gap-3 text-sm">
+                <div className="grid w-full grid-cols-1 gap-3 text-sm sm:grid-cols-2 lg:w-auto">
                   {["Tanpa biaya pendaftaran", "Pencairan mingguan", "Dashboard pendapatan", "Dukungan tim lokal"].map((b) => (
                     <span key={b} className="glass-dark rounded-2xl px-4 py-3 font-semibold">✓ {b}</span>
                   ))}
@@ -352,7 +352,7 @@ export default function Welcome({ destinations = [], activities = [], reviews = 
         <section className="container-x pb-24">
           <div className="mx-auto max-w-3xl text-center">
             <Reveal>
-              <h2 className="font-display text-4xl font-extrabold leading-tight text-balance sm:text-5xl">
+              <h2 className="font-display text-3xl font-extrabold leading-tight text-balance sm:text-5xl">
                 Siap main? <span className="gradient-text">Booking sekarang,</span> datang tinggal seru-seruan.
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-muted-foreground">

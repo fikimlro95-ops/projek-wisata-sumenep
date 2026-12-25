@@ -37,7 +37,7 @@ export function SearchBox({ destinations, categories }: { destinations: Option[]
         <Sparkles size={15} className="text-accent" /> Ke mana kamu ingin bermain?
       </p>
       <div className="grid gap-3 md:grid-cols-[1fr_1fr_1fr_0.8fr_auto]">
-        <label className="relative block">
+        <label className="relative block min-w-0">
           <MapPin size={16} className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-secondary" />
           <span className="sr-only">Pilih Pantai</span>
           <select value={destination} onChange={(e) => setDestination(e.target.value)} className={fieldCls}>
@@ -46,7 +46,7 @@ export function SearchBox({ destinations, categories }: { destinations: Option[]
           </select>
           <ChevronDown size={15} className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-neutral-500" />
         </label>
-        <label className="relative block">
+        <label className="relative block min-w-0">
           <Sparkles size={16} className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-secondary" />
           <span className="sr-only">Pilih Aktivitas</span>
           <select value={category} onChange={(e) => setCategory(e.target.value)} className={fieldCls}>
@@ -55,7 +55,7 @@ export function SearchBox({ destinations, categories }: { destinations: Option[]
           </select>
           <ChevronDown size={15} className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-neutral-500" />
         </label>
-        <label className="relative block">
+        <label className="relative block min-w-0">
           <Calendar size={16} className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-secondary" />
           <span className="sr-only">Pilih Tanggal</span>
           <input
@@ -63,10 +63,10 @@ export function SearchBox({ destinations, categories }: { destinations: Option[]
             min={today}
             value={date}
             onChange={(e) => setDate(e.target.value)}
-            className="w-full rounded-xl border border-white/30 bg-white/95 py-3 pl-10 pr-3 text-sm font-semibold text-neutral-800 shadow-sm outline-none transition-colors duration-150 cursor-pointer focus:border-accent focus:bg-white focus:ring-2 focus:ring-accent/30"
+            className="w-full min-w-0 rounded-xl border border-white/30 bg-white/95 py-3 pl-10 pr-3 text-sm font-semibold text-neutral-800 shadow-sm outline-none transition-colors duration-150 cursor-pointer focus:border-accent focus:bg-white focus:ring-2 focus:ring-accent/30"
           />
         </label>
-        <label className="relative block">
+        <label className="relative block min-w-0">
           <Clock size={16} className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-secondary" />
           <span className="sr-only">Pilih Jam</span>
           <select value={time} onChange={(e) => setTime(e.target.value)} className={fieldCls}>
